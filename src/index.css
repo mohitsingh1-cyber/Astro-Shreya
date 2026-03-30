@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Work Sans", sans-serif;
+
+  --color-primary: #a04100;
+  --color-primary-container: #ff6b00;
+  --color-on-primary-container: #572000;
+  
+  --color-secondary: #655d53;
+  --color-secondary-container: #ece1d4;
+  --color-on-secondary-container: #6b6359;
+
+  --color-tertiary: #0062a1;
+  --color-tertiary-fixed: #d0e4ff;
+  --color-on-tertiary-fixed-variant: #00497b;
+
+  --color-surface: #fcf9f8;
+  --color-surface-container: #f0eded;
+  --color-surface-container-low: #f6f3f2;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #eae7e7;
+  
+  --color-on-surface: #1b1c1c;
+  --color-on-surface-variant: #5a4136;
+  
+  --color-outline-variant: #e2bfb0;
+
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body;
+  }
+}
+
+.editorial-shadow {
+  box-shadow: 0 20px 40px rgba(90, 65, 54, 0.08);
+}
+
+.glass-effect {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.9);
+}
